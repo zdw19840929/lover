@@ -30,15 +30,15 @@
           "paragraphs": [
             "Shared content can include photos, voice recordings, messages, drawings, text and stickers, selected locations and map previews, calendar events, lists, goals, polls, and reactions. A nickname, avatar, and optional FaceTime contact can be visible to members of your spaces.",
             "iCloud account identifiers, membership details, record identifiers, and timestamps help associate content with the correct account and space. You do not provide your Apple Account password to Lover.",
-            "A personal join code contains the app’s iCloud account identifier and the nickname you choose to include. It identifies the intended invitee; it is not an access token or proof of identity. No iCloud email entry is required. Share your code only with intended space creators and verify the recipient before granting access."
+            "Older systems retain a compatibility join-code flow. A personal join code contains the app’s iCloud account identifier and the nickname you choose to include. It identifies an invitee, does not itself grant space access, and is not proof of identity. Direct invitations do not require exchanging this code. Lover never asks for your Apple Account password."
           ]
         },
         {
           "title": "iCloud, members, and local storage",
           "paragraphs": [
             "Shared content is stored using Apple CloudKit in private/shared databases and cached on your device and in the App Group used by widgets. Lover does not operate a separate server for chat storage. Apple provides iCloud under its own terms and [privacy policy](https://www.apple.com/legal/privacy/).",
-            "New spaces use private invitations. The creator adds a specific iCloud account using that person’s join code, then shares a reusable space link or QR code. Only invited accounts can accept; forwarding the link alone does not grant access. The creator can remove an individual member or cancel a pending invitation. Members can save copies of content.",
-            "Existing open-link spaces are not converted automatically. If the creator confirms conversion to private invitations, space content and its storage zone are preserved. Existing public-link members lose access and must be reinvited using their join codes. Removing a member revokes future cloud access; it cannot recall copies already saved on their devices.",
+            "On iOS 18 or later, the creator can send a private invitation link or QR code without knowing the recipient’s email, phone number or account identifier. Each invitation can add one new member: the first eligible iCloud account to accept it claims that invitation. Send it only to the intended person. After it is claimed, it cannot add another account. Create another invitation for someone else. The creator can cancel a pending invitation or remove one member without deleting the space’s content. Members may save copies.",
+            "Existing open-link spaces are not converted automatically. If the creator confirms conversion to private invitations, space content and its storage zone are preserved. Existing public-link members lose access and need new invitations. Removing a member revokes future cloud access; it cannot recall copies already saved on their devices.",
             "Widgets display your selected content outside the app. Consider who can see your screen when choosing content and placing widgets."
           ]
         },
@@ -110,7 +110,7 @@
           "title": "Your account and shared spaces",
           "paragraphs": [
             "An eligible iCloud account and available iCloud storage are needed for cloud sharing. You are responsible for your device and account security. Never give us your Apple Account password.",
-            "Space permissions let invited members view, save and edit shared content. New spaces use private invitations: the creator confirms a person’s join code before sharing a space link or QR code for that account to accept. Forwarding a link does not by itself authorize another account. Creators can remove individual members, cancel pending invitations, stop sharing or dissolve the space; members can leave."
+            "Space permissions let members view, save and edit shared content. Direct private invitations can each add one new member without advance contact details. The first eligible iCloud account to accept an invitation claims it; share it directly with the intended person. Once claimed, forwarding it does not authorize another account. Creators can cancel pending invitations, remove individual members, stop sharing or dissolve the space; members can leave."
           ]
         },
         {
@@ -161,7 +161,7 @@
         {
           "title": "Create or join a space",
           "paragraphs": [
-            "Sign in to iCloud in iOS Settings and allow Lover to use iCloud. Create a space using the add button. The person joining opens Me → My join code and shares their code or QR image with the creator. The creator opens the space’s menu → Invite Members → Invite with join code, pastes or scans the code (or reads a QR photo), checks the recipient and confirms. Then share the space link or QR code. Open it in Lover using the invited iCloud account to accept. One space QR code can be reused by multiple pre-invited accounts; it does not allow arbitrary people to join."
+            "Sign in to iCloud in iOS Settings and allow Lover to use iCloud. Create a space, then open its menu → Invite members. Choose Send invitation or QR invitation and send it to the other person. They open or scan it and accept to enter the conversation. No email entry, personal code exchange or second approval is needed for direct invitations. Each invitation can add one new member; choose Invite someone else for another person. Creating direct invitations requires iOS 18 or later. Older systems retain the compatibility join-code flow."
           ]
         },
         {
@@ -203,7 +203,7 @@
         {
           "title": "Remove members or convert an older space",
           "paragraphs": [
-            "As creator, open the space’s menu → Invite Members. Use the menu beside a member to remove them or cancel their pending invitation. For a legacy open-link space, choose Keep data and switch to private invitations and read the confirmation before proceeding. This preserves photos, voice messages, chats, calendars, lists, goals and polls in the existing space, but existing public-link members need new private invitations. Uninstalling the app or removing a member cannot remotely erase copies saved on another device."
+            "As creator, open the space’s menu → Invite members. Use the menu beside a member to remove them or cancel their pending invitation. For a legacy open-link space, choose Keep data and switch to private invitations and read the confirmation before proceeding. This preserves photos, voice messages, chats, calendars, lists, goals and polls in the existing space, but existing public-link members need new invitations. Uninstalling the app or removing a member cannot remotely erase copies saved on another device."
           ]
         }
       ]
