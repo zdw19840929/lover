@@ -164,7 +164,8 @@
         {
           "title": "Create or join a space",
           "paragraphs": [
-            "Sign in to iCloud in iOS Settings and allow Lover to use iCloud. After creating a space, open its More menu → Invite members and choose Send invitation or QR invitation. The recipient opens the invitation and taps Request to join. The creator approves under Join requests on the same page, then the recipient enters the chat. The flow is identical on iOS 17 and later; one link or QR code supports multiple applicants without email addresses or personal codes. External links first open a webpage with an Open in Lover button. In the app, Shared spaces → Join a space also accepts a pasted link, a scanned QR code or a QR photo. Both people need an app version that supports this flow. Offline or closed apps check again when brought to the foreground."
+            "Sign in to iCloud in iOS Settings and allow Lover to use iCloud. After creating a space, open its More menu → Invite members and choose Send invitation or QR invitation. The recipient opens the invitation and taps Request to join. The creator approves under Join requests on the same page, then the recipient enters the chat. The flow is identical on iOS 17 and later; one link or QR code supports multiple applicants without email addresses or personal codes. External links first open a webpage with an Open in Lover button. In the app, Shared spaces → Join a space also accepts a pasted link, a scanned QR code or a QR photo. Both people need an app version that supports this flow. Offline or closed apps check again when brought to the foreground.",
+            "New invitation QR cards use Lover’s app URL scheme. Scanners that support it can open Lover directly without a webpage. Previously saved web QR cards do not change automatically; share a new QR card from the app. The invitation and membership stay the same."
           ]
         },
         {
