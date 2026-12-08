@@ -29,21 +29,23 @@
           "title": "Information you choose to share",
           "paragraphs": [
             "Shared content can include photos, voice recordings, messages, drawings, text and stickers, selected locations and map previews, calendar events, lists, goals, polls, and reactions. A nickname, avatar, and optional FaceTime contact can be visible to members of your spaces.",
-            "iCloud account identifiers, membership details, record identifiers, and timestamps help associate content with the correct account and space. You do not provide your Apple Account password to Lover."
+            "iCloud account identifiers, membership details, record identifiers, and timestamps help associate content with the correct account and space. You do not provide your Apple Account password to Lover.",
+            "A personal join code contains the app’s iCloud account identifier and the nickname you choose to include. It identifies the intended invitee; it is not an access token or proof of identity. No iCloud email entry is required. Share your code only with intended space creators and verify the recipient before granting access."
           ]
         },
         {
           "title": "iCloud, members, and local storage",
           "paragraphs": [
             "Shared content is stored using Apple CloudKit in private/shared databases and cached on your device and in the App Group used by widgets. Lover does not operate a separate server for chat storage. Apple provides iCloud under its own terms and [privacy policy](https://www.apple.com/legal/privacy/).",
-            "The members and permissions of a space determine who can access its shared content. A reusable invitation link can allow other link holders to join when link access is enabled. Protect your invitation links; members may save copies of shared content.",
+            "New spaces use private invitations. The creator adds a specific iCloud account using that person’s join code, then shares a reusable space link or QR code. Only invited accounts can accept; forwarding the link alone does not grant access. The creator can remove an individual member or cancel a pending invitation. Members can save copies of content.",
+            "Existing open-link spaces are not converted automatically. If the creator confirms conversion to private invitations, space content and its storage zone are preserved. Existing public-link members lose access and must be reinvited using their join codes. Removing a member revokes future cloud access; it cannot recall copies already saved on their devices.",
             "Widgets display your selected content outside the app. Consider who can see your screen when choosing content and placing widgets."
           ]
         },
         {
           "title": "Permissions and Apple services",
           "paragraphs": [
-            "Camera and microphone access are used when you choose to capture photos or record a voice message. The system photo picker gives access to the items you select; saving a photo requests permission to add to your photo library.",
+            "Camera access is used when you choose to take photos or scan a member’s join code. Microphone access is used when you record a voice message. The system photo picker gives access to the items you select, including a QR image you choose to read; saving a photo requests permission to add to your photo library.",
             "Location access supports selecting a place and displaying your location on a map. A selected location is shared with members when you send it. Lover does not provide continuous background location tracking. Map display and place searches use Apple Maps services.",
             "Calendar permission lets you select events to import. The app shares selected titles and dates, rather than copying your entire system calendar. Speech-to-text currently requires on-device recognition and does not fall back to a remote speech recognizer.",
             "Notifications are optional and disabled in the app by default. FaceTime calls are handed to the system FaceTime app. You can review and change system permissions in iOS Settings."
@@ -108,7 +110,7 @@
           "title": "Your account and shared spaces",
           "paragraphs": [
             "An eligible iCloud account and available iCloud storage are needed for cloud sharing. You are responsible for your device and account security. Never give us your Apple Account password.",
-            "Space permissions can allow members to view, save, or edit shared content. When reusable link joining is enabled, other people holding that link may join. Share links carefully. Space owners can stop sharing or dissolve a space; members can leave."
+            "Space permissions let invited members view, save and edit shared content. New spaces use private invitations: the creator confirms a person’s join code before sharing a space link or QR code for that account to accept. Forwarding a link does not by itself authorize another account. Creators can remove individual members, cancel pending invitations, stop sharing or dissolve the space; members can leave."
           ]
         },
         {
@@ -159,7 +161,7 @@
         {
           "title": "Create or join a space",
           "paragraphs": [
-            "Sign in to iCloud in iOS Settings and allow Lover to use iCloud. Create a space with the add button. The owner can open Invite Members and share a link or QR code. Reusable joining must be enabled by the owner. Open invitations on the device where you use Lover."
+            "Sign in to iCloud in iOS Settings and allow Lover to use iCloud. Create a space using the add button. The person joining opens Me → My join code and shares their code or QR image with the creator. The creator opens the space’s menu → Invite Members → Invite with join code, pastes or scans the code (or reads a QR photo), checks the recipient and confirms. Then share the space link or QR code. Open it in Lover using the invited iCloud account to accept. One space QR code can be reused by multiple pre-invited accounts; it does not allow arbitrary people to join."
           ]
         },
         {
@@ -196,6 +198,12 @@
           "title": "Privacy requests or content concerns",
           "paragraphs": [
             "First use the app’s profile, message, and space controls where possible. For an unresolved privacy request or harmful shared content, contact [dw19840929@foxmail.com](mailto:dw19840929@foxmail.com) with a brief description. Do not post private content in public GitHub issues. These help pages are available in English, Japanese, Simplified Chinese, and Traditional Chinese."
+          ]
+        },
+        {
+          "title": "Remove members or convert an older space",
+          "paragraphs": [
+            "As creator, open the space’s menu → Invite Members. Use the menu beside a member to remove them or cancel their pending invitation. For a legacy open-link space, choose Keep data and switch to private invitations and read the confirmation before proceeding. This preserves photos, voice messages, chats, calendars, lists, goals and polls in the existing space, but existing public-link members need new private invitations. Uninstalling the app or removing a member cannot remotely erase copies saved on another device."
           ]
         }
       ]
