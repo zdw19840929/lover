@@ -77,7 +77,8 @@ def build():
     if bundled:
         bundled.mkdir(parents=True, exist_ok=True)
     for source in (SITE / 'static').iterdir():
-        shutil.copyfile(source, output / source.name)
+        if source.is_dir(): shutil.copytree(source, output / source.name, dirs_exist_ok=True)
+        else: shutil.copyfile(source, output / source.name)
     for code in LANGUAGES:
         source = SITE / 'content' / f'{code}.json'
         content = json.loads(source.read_text())
@@ -100,7 +101,7 @@ def build():
                 alias.mkdir(parents=True, exist_ok=True)
                 (alias / 'index.html').write_text(render(content, document, base))
     (output / '.nojekyll').touch()
-    print('Built 20 static pages' + (' and 4 identical offline documents.' if bundled else '.') + ' No JavaScript, cookies or external fonts.')
+    print('Built 20 document pages, 1 invitation landing page' + (' and 4 identical offline documents.' if bundled else '.') + ' Invitation JavaScript stays local; no analytics or cookies.')
 
 
 if __name__ == '__main__':

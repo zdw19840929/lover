@@ -30,14 +30,15 @@
           "paragraphs": [
             "Shared content can include photos, voice recordings, messages, drawings, text and stickers, selected locations and map previews, calendar events, lists, goals, polls, and reactions. A nickname, avatar, and optional FaceTime contact can be visible to members of your spaces.",
             "iCloud account identifiers, membership details, record identifiers, and timestamps help associate content with the correct account and space. You do not provide your Apple Account password to Lover.",
-            "Older systems retain a compatibility join-code flow. A personal join code contains the app’s iCloud account identifier and the nickname you choose to include. It identifies an invitee, does not itself grant space access, and is not proof of identity. Direct invitations do not require exchanging this code. Lover never asks for your Apple Account password."
+            "When requesting to join, the app uses the nickname and small avatar you provide for the creator to review, and associates the request with your CloudKit account identifier. Older personal join-code links remain compatible, but the new flow does not require exchanging personal codes."
           ]
         },
         {
           "title": "iCloud, members, and local storage",
           "paragraphs": [
             "Shared content is stored using Apple CloudKit in private/shared databases and cached on your device and in the App Group used by widgets. Lover does not operate a separate server for chat storage. Apple provides iCloud under its own terms and [privacy policy](https://www.apple.com/legal/privacy/).",
-            "On iOS 18 or later, the creator can send a private invitation link or QR code without knowing the recipient’s email, phone number or account identifier. Each invitation can add one new member: the first eligible iCloud account to accept it claims that invitation. Send it only to the intended person. After it is claimed, it cannot add another account. Create another invitation for someone else. The creator can cancel a pending invitation or remove one member without deleting the space’s content. Members may save copies.",
+            "On iOS 17 and later, invitations use the same reusable link or QR code. Anyone holding it may request to join, but access is granted only after the creator explicitly approves private sharing permissions. Creators can decline requests, remove individual members or reset the invitation. Resetting does not affect authorized members. Removing a member preserves space content; members may already have saved copies.",
+            "To coordinate requests, the CloudKit public database stores invitation identifiers, public keys, status, an encrypted space title, encrypted requests and encrypted decisions. Applicant nicknames and small avatars use Curve25519 key agreement and AES-GCM encryption for the relevant creator; each decision is encrypted for its applicant. Private keys and invitation secrets stay in the relevant account’s unshared CloudKit private zone. Chat, photos, voice messages, locations and checklist content are not stored in these public request records. A public database is not private: server-assigned account identifiers, record relationships and timestamps remain readable by app users and manageable by the developer in CloudKit Console.",
             "Existing open-link spaces are not converted automatically. If the creator confirms conversion to private invitations, space content and its storage zone are preserved. Existing public-link members lose access and need new invitations. Removing a member revokes future cloud access; it cannot recall copies already saved on their devices.",
             "Widgets display your selected content outside the app. Consider who can see your screen when choosing content and placing widgets."
           ]
@@ -64,14 +65,16 @@
           "title": "Retention and deletion",
           "paragraphs": [
             "Cloud content remains until it is removed through the applicable space or message controls. Deleting your own message removes it from the shared space; hiding a received message affects your own view. Leaving a space removes your access and does not erase content for remaining members. Dissolving a space deletes that space’s shared content and affects all its members.",
-            "Removing the app or clearing local files does not by itself delete iCloud content or API keys in Keychain. Copies saved by other members, Apple-managed backups, and data retained by AI providers are subject to their respective controls and retention policies. Device caches may be recreated when content is downloaded again."
+            "Removing the app or clearing local files does not by itself delete iCloud content or API keys in Keychain. Copies saved by other members, Apple-managed backups, and data retained by AI providers are subject to their respective controls and retention policies. Device caches may be recreated when content is downloaded again.",
+            "Join requests expire after seven days. When applicants run the app again, it cleans up their successfully joined or expired requests and temporary keys; applicants can actively cancel their own request. Expired encrypted decisions are cleaned up when the creator next reviews requests. Expiration does not mean automatic physical deletion from CloudKit: accounts that do not run the app again may leave expired ciphertext and system metadata. Contact support for deletion assistance. Resetting an invitation closes the old entry point and does not remotely delete records created by other accounts."
           ]
         },
         {
           "title": "Advertising, security, and website hosting",
           "paragraphs": [
             "The current app does not include advertising SDKs or cross-app advertising tracking. Local preferences, cache metadata, and timers support app functionality rather than device fingerprinting.",
-            "We use platform access controls and device storage protections, but no transmission or storage method guarantees absolute security. This website is hosted on GitHub Pages, which may process visitors’ IP addresses and request logs for security under the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). The site adds no analytics scripts or advertising cookies."
+            "We use platform access controls and device storage protections, but no transmission or storage method guarantees absolute security. This website is hosted on GitHub Pages, which may process visitors’ IP addresses and request logs for security under the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). The site adds no analytics scripts or advertising cookies.",
+            "The invitation page reads the URL fragment locally and opens Lover only when you tap the button. It does not submit the fragment to the website server or add analytics, cookies or persistent browser storage. Do not post private invitation links publicly."
           ]
         },
         {
@@ -110,7 +113,7 @@
           "title": "Your account and shared spaces",
           "paragraphs": [
             "An eligible iCloud account and available iCloud storage are needed for cloud sharing. You are responsible for your device and account security. Never give us your Apple Account password.",
-            "Space permissions let members view, save and edit shared content. Direct private invitations can each add one new member without advance contact details. The first eligible iCloud account to accept an invitation claims it; share it directly with the intended person. Once claimed, forwarding it does not authorize another account. Creators can cancel pending invitations, remove individual members, stop sharing or dissolve the space; members can leave."
+            "All supported systems use invitation links or QR codes to request access. The creator must approve private sharing permissions before a person can join. One invitation can receive multiple requests. Applicant-provided nicknames and avatars are not verified real-world identities. Creators can decline requests, reset invitations, remove individual members, stop sharing or dissolve a space; members can leave. Sharing permissions may allow viewing, saving and jointly editing content."
           ]
         },
         {
@@ -161,7 +164,7 @@
         {
           "title": "Create or join a space",
           "paragraphs": [
-            "Sign in to iCloud in iOS Settings and allow Lover to use iCloud. Create a space, then open its menu → Invite members. Choose Send invitation or QR invitation and send it to the other person. They open or scan it and accept to enter the conversation. No email entry, personal code exchange or second approval is needed for direct invitations. Each invitation can add one new member; choose Invite someone else for another person. Creating direct invitations requires iOS 18 or later. Older systems retain the compatibility join-code flow."
+            "Sign in to iCloud in iOS Settings and allow Lover to use iCloud. After creating a space, open its More menu → Invite members and choose Send invitation or QR invitation. The recipient opens the invitation and taps Request to join. The creator approves under Join requests on the same page, then the recipient enters the chat. The flow is identical on iOS 17 and later; one link or QR code supports multiple applicants without email addresses or personal codes. External links first open a webpage with an Open in Lover button. In the app, Shared spaces → Join a space also accepts a pasted link, a scanned QR code or a QR photo. Both people need an app version that supports this flow. Offline or closed apps check again when brought to the foreground."
           ]
         },
         {

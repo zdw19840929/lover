@@ -29,8 +29,9 @@ pages = {}
 for path in (SITE / 'docs').rglob('*.html'):
     page = Page(); page.feed(path.read_text()); pages[path] = page
     assert page.language in ['en', 'ja', 'zh-Hans', 'zh-Hant'], path
-    assert page.h1 == 1 and page.viewport and page.scripts == 0, path
-assert len(pages) == 20
+    assert page.h1 == 1 and page.viewport, path
+    assert page.scripts == (1 if path.parent.name == 'join' else 0), path
+assert len(pages) == 21
 links = 0
 for path, page in pages.items():
     for link in page.links:

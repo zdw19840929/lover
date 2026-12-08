@@ -24,7 +24,7 @@ python3 Scripts/build_privacy_site.py
 python3 Scripts/check_privacy_site.py
 ```
 
-Commit the updated content and `docs/` output. GitHub Pages publishes the **main** branch's **/docs** directory. The website needs no JavaScript, cookies, database, analytics script, external fonts, or custom server. HTTPS is provided by GitHub Pages.
+Commit the updated content and `docs/` output. GitHub Pages publishes the **main** branch's **/docs** directory. The policy pages need no JavaScript. The `/join/` invitation page uses local JavaScript to pass the URL fragment to Lover after a tap; it does not send the fragment to the server or use cookies, analytics, browser storage or a custom backend. HTTPS is provided by GitHub Pages.
 
 This repository contains public website material. iOS app source and user content are maintained separately. Never add API keys, private messages, or private screenshots to this repository or its public issues.
 
