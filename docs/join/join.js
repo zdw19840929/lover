@@ -1,10 +1,10 @@
 'use strict';
 // The capability stays in the URL fragment. No fetch, analytics, cookies or browser storage.
 const editions = {
-  en: ['A little space for us.', 'Open Lover to request to join. You can start sharing once the creator approves.', 'Open in Lover', "Requires Lover and an iCloud account. If you haven't installed Lover yet, install it and open this invitation again.", 'This invitation is invalid. Ask the creator for a new link.', 'Privacy policy'],
-  ja: ['大切な人と、ひとつの空間。', 'Loverで参加を申請します。作成者が承認すると、日常を共有できます。', 'Loverで開く', 'LoverとiCloudアカウントが必要です。未インストールの場合は、インストール後にこの招待をもう一度開いてください。', '招待が無効です。作成者に新しいリンクを送ってもらってください。', 'プライバシーポリシー'],
-  'zh-Hans': ['留一个位置，和你一起。', '打开 Lover 申请加入，创建者同意后就能一起分享日常。', '在 Lover 中打开', '需要安装 Lover 并登录 iCloud。尚未安装时，请安装后重新打开此邀请。', '邀请链接无效，请向创建者索取新邀请。', '隐私政策'],
-  'zh-Hant': ['留一個位置，和你一起。', '開啟 Lover 申請加入，建立者同意後就能一起分享日常。', '在 Lover 中開啟', '需要安裝 Lover 並登入 iCloud。尚未安裝時，請安裝後重新開啟此邀請。', '邀請連結無效，請向建立者索取新邀請。', '隱私權政策']
+  en: ['A little space for us.', 'Open Pibbu to request to join. You can start sharing once the creator approves.', 'Open in Pibbu', "Requires Pibbu and an iCloud account. If you haven't installed Pibbu yet, install it and open this invitation again.", 'This invitation is invalid. Ask the creator for a new link.', 'Privacy policy'],
+  ja: ['大切な人と、ひとつの空間。', 'Pibbuで参加を申請します。作成者が承認すると、日常を共有できます。', 'Pibbuで開く', 'PibbuとiCloudアカウントが必要です。未インストールの場合は、インストール後にこの招待をもう一度開いてください。', '招待が無効です。作成者に新しいリンクを送ってもらってください。', 'プライバシーポリシー'],
+  'zh-Hans': ['留一个位置，和你一起。', '打开 Pibbu 申请加入，创建者同意后就能一起分享日常。', '在 Pibbu 中打开', '需要安装 Pibbu 并登录 iCloud。尚未安装时，请安装后重新打开此邀请。', '邀请链接无效，请向创建者索取新邀请。', '隐私政策'],
+  'zh-Hant': ['留一個位置，和你一起。', '開啟 Pibbu 申請加入，建立者同意後就能一起分享日常。', '在 Pibbu 中開啟', '需要安裝 Pibbu 並登入 iCloud。尚未安裝時，請安裝後重新開啟此邀請。', '邀請連結無效，請向建立者索取新邀請。', '隱私權政策']
 };
 const preferred = (navigator.languages || [navigator.language || 'en'])[0];
 const language = /^ja/i.test(preferred) ? 'ja' : /^zh-(TW|HK|MO|Hant)/i.test(preferred) ? 'zh-Hant' : /^zh/i.test(preferred) ? 'zh-Hans' : 'en';

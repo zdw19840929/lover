@@ -22,21 +22,21 @@
         {
           "title": "About this policy",
           "paragraphs": [
-            "Lover is an iOS app for private shared spaces, operated by DAWEI. This policy covers the app, its widgets, and this support website. Contact: [dw19840929@foxmail.com](mailto:dw19840929@foxmail.com)."
+            "Pibbu is an iOS app for private shared spaces, operated by DAWEI. This policy covers the app, its widgets, and this support website. Contact: [dw19840929@foxmail.com](mailto:dw19840929@foxmail.com)."
           ]
         },
         {
           "title": "Information you choose to share",
           "paragraphs": [
             "Shared content can include photos, voice recordings, messages, drawings, text and stickers, selected locations and map previews, calendar events, lists, goals, polls, and reactions. A nickname, avatar, and optional FaceTime contact can be visible to members of your spaces.",
-            "iCloud account identifiers, membership details, record identifiers, and timestamps help associate content with the correct account and space. You do not provide your Apple Account password to Lover.",
+            "iCloud account identifiers, membership details, record identifiers, and timestamps help associate content with the correct account and space. You do not provide your Apple Account password to Pibbu.",
             "When requesting to join, the app uses the nickname and small avatar you provide for the creator to review, and associates the request with your CloudKit account identifier. Older personal join-code links remain compatible, but the new flow does not require exchanging personal codes."
           ]
         },
         {
           "title": "iCloud, members, and local storage",
           "paragraphs": [
-            "Shared content is stored using Apple CloudKit in private/shared databases and cached on your device and in the App Group used by widgets. Lover does not operate a separate server for chat storage. Apple provides iCloud under its own terms and [privacy policy](https://www.apple.com/legal/privacy/).",
+            "Shared content is stored using Apple CloudKit in private/shared databases and cached on your device and in the App Group used by widgets. Pibbu does not operate a separate server for chat storage. Apple provides iCloud under its own terms and [privacy policy](https://www.apple.com/legal/privacy/).",
             "On iOS 17 and later, invitations use the same reusable link or QR code. Anyone holding it may request to join, but access is granted only after the creator explicitly approves private sharing permissions. Creators can decline requests, remove individual members or reset the invitation. Resetting does not affect authorized members. Removing a member preserves space content; members may already have saved copies.",
             "To coordinate requests, the CloudKit public database stores invitation identifiers, public keys, status, an encrypted space title, encrypted requests and encrypted decisions. Applicant nicknames and small avatars use Curve25519 key agreement and AES-GCM encryption for the relevant creator; each decision is encrypted for its applicant. Private keys and invitation secrets stay in the relevant account’s unshared CloudKit private zone. Chat, photos, voice messages, locations and checklist content are not stored in these public request records. A public database is not private: server-assigned account identifiers, record relationships and timestamps remain readable by app users and manageable by the developer in CloudKit Console.",
             "Existing open-link spaces are not converted automatically. If the creator confirms conversion to private invitations, space content and its storage zone are preserved. Existing public-link members lose access and need new invitations. Removing a member revokes future cloud access; it cannot recall copies already saved on their devices.",
@@ -47,7 +47,7 @@
           "title": "Permissions and Apple services",
           "paragraphs": [
             "Camera access is used when you choose to take photos or scan a member’s join code. Microphone access is used when you record a voice message. The system photo picker gives access to the items you select, including a QR image you choose to read; saving a photo requests permission to add to your photo library.",
-            "Location access supports selecting a place and displaying your location on a map. A selected location is shared with members when you send it. Lover does not provide continuous background location tracking. Map display and place searches use Apple Maps services.",
+            "Location access supports selecting a place and displaying your location on a map. A selected location is shared with members when you send it. Pibbu does not provide continuous background location tracking. Map display and place searches use Apple Maps services.",
             "Calendar permission lets you select events to import. The app shares selected titles and dates, rather than copying your entire system calendar. Speech-to-text currently requires on-device recognition and does not fall back to a remote speech recognizer.",
             "Notifications are optional and disabled in the app by default. FaceTime calls are handed to the system FaceTime app. You can review and change system permissions in iOS Settings."
           ]
@@ -57,7 +57,7 @@
           "paragraphs": [
             "AI decoration is optional. After you choose an AI configuration and agree to upload, generating a layout sends a compressed copy of the current photo and your layout instructions, style, language, and related layout information directly to the configured endpoint.",
             "The available configurations include OpenAI, Anthropic Claude, DeepSeek, Google Gemini, and custom compatible endpoints. The actual recipient is the endpoint you configure. The service may process and retain requests, associate them with your provider account, and charge you under its own terms. Do not submit content you are not authorized to share.",
-            "API keys are stored in this device’s Keychain and used to authenticate requests to the chosen endpoint. They are not synced to space members through CloudKit. You can remove configurations and keys in AI settings and revoke Lover’s upload consent in Privacy & Support. Revoking consent stops future uploads until you agree again; it does not delete requests already received by a provider.",
+            "API keys are stored in this device’s Keychain and used to authenticate requests to the chosen endpoint. They are not synced to space members through CloudKit. You can remove configurations and keys in AI settings and revoke Pibbu’s upload consent in Privacy & Support. Revoking consent stops future uploads until you agree again; it does not delete requests already received by a provider.",
             "Review the relevant policies: [OpenAI](https://openai.com/policies/privacy-policy/), [Anthropic](https://www.anthropic.com/legal/privacy), [DeepSeek](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html), and [Google](https://policies.google.com/privacy). For a custom endpoint, consult that operator."
           ]
         },
@@ -74,7 +74,7 @@
           "paragraphs": [
             "The current app does not include advertising SDKs or cross-app advertising tracking. Local preferences, cache metadata, and timers support app functionality rather than device fingerprinting.",
             "We use platform access controls and device storage protections, but no transmission or storage method guarantees absolute security. This website is hosted on GitHub Pages, which may process visitors’ IP addresses and request logs for security under the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). The site adds no analytics scripts or advertising cookies.",
-            "The invitation page reads the URL fragment locally and opens Lover only when you tap the button. It does not submit the fragment to the website server or add analytics, cookies or persistent browser storage. Do not post private invitation links publicly."
+            "The invitation page reads the URL fragment locally and opens Pibbu only when you tap the button. It does not submit the fragment to the website server or add analytics, cookies or persistent browser storage. Do not post private invitation links publicly."
           ]
         },
         {
@@ -101,12 +101,12 @@
     },
     "terms": {
       "title": "Terms of Service",
-      "summary": "Simple rules for sharing thoughtfully and using Lover responsibly.",
+      "summary": "Simple rules for sharing thoughtfully and using Pibbu responsibly.",
       "sections": [
         {
-          "title": "Using Lover",
+          "title": "Using Pibbu",
           "paragraphs": [
-            "Lover is operated by DAWEI and provides private spaces, widgets, creative tools, calendars, lists, goals, and polls. Use the app in accordance with these terms, the App Store age rating, and applicable law. Obtain a parent or guardian’s permission where required."
+            "Pibbu is operated by DAWEI and provides private spaces, widgets, creative tools, calendars, lists, goals, and polls. Use the app in accordance with these terms, the App Store age rating, and applicable law. Obtain a parent or guardian’s permission where required."
           ]
         },
         {
@@ -120,20 +120,20 @@
           "title": "Your content and respectful use",
           "paragraphs": [
             "You keep your rights to your content. Share only material you have the rights and permission to use, including images and information about other people. Allow the processing and sharing needed to deliver the functions you request.",
-            "Do not use Lover for illegal content, harassment, threats, exploitation, non-consensual intimate material, infringement, fraud, or unauthorized access. Report concerns to [dw19840929@foxmail.com](mailto:dw19840929@foxmail.com). Describe the issue first and avoid sending another person’s private content unless necessary and authorized."
+            "Do not use Pibbu for illegal content, harassment, threats, exploitation, non-consensual intimate material, infringement, fraud, or unauthorized access. Report concerns to [dw19840929@foxmail.com](mailto:dw19840929@foxmail.com). Describe the issue first and avoid sending another person’s private content unless necessary and authorized."
           ]
         },
         {
           "title": "AI and external services",
           "paragraphs": [
             "Optional AI features use the provider or endpoint you configure and are subject to that service’s terms, privacy practices, availability, and billing. You are responsible for provider credentials and charges. Review generated content for accuracy, appropriateness, and rights before sharing.",
-            "iCloud, Maps, FaceTime, and other Apple services are provided by Apple under their respective terms. Removing content from Lover does not automatically remove copies held by external services or other members."
+            "iCloud, Maps, FaceTime, and other Apple services are provided by Apple under their respective terms. Removing content from Pibbu does not automatically remove copies held by external services or other members."
           ]
         },
         {
           "title": "Availability and limitations",
           "paragraphs": [
-            "Sync, notifications, widget refreshes, camera features, and on-device recognition depend on the device, permissions, network, system scheduling, and third-party services. Delivery and refresh are not guaranteed to be immediate. Lover is not an emergency communication service or a continuous location tracker."
+            "Sync, notifications, widget refreshes, camera features, and on-device recognition depend on the device, permissions, network, system scheduling, and third-party services. Delivery and refresh are not guaranteed to be immediate. Pibbu is not an emergency communication service or a continuous location tracker."
           ]
         },
         {
@@ -164,14 +164,14 @@
         {
           "title": "Create or join a space",
           "paragraphs": [
-            "Sign in to iCloud in iOS Settings and allow Lover to use iCloud. After creating a space, open its More menu → Invite members and choose Send invitation or QR invitation. The recipient opens the invitation and taps Request to join. The creator approves under Join requests on the same page, then the recipient enters the chat. The flow is identical on iOS 17 and later; one link or QR code supports multiple applicants without email addresses or personal codes. External links first open a webpage with an Open in Lover button. In the chat, tap Scan at the top right to scan an invitation QR code or read one from Photos, then review the invitation and request to join. Both people need an app version that supports this flow. Offline or closed apps check again when brought to the foreground.",
-            "New invitation QR cards use Lover’s app URL scheme. Scanners that support it can open Lover directly without a webpage. Previously saved web QR cards do not change automatically; share a new QR card from the app. The invitation and membership stay the same."
+            "Sign in to iCloud in iOS Settings and allow Pibbu to use iCloud. After creating a space, open its More menu → Invite members and choose Send invitation or QR invitation. The recipient opens the invitation and taps Request to join. The creator approves under Join requests on the same page, then the recipient enters the chat. The flow is identical on iOS 17 and later; one link or QR code supports multiple applicants without email addresses or personal codes. External links first open a webpage with an Open in Pibbu button. In the chat, tap Scan at the top right to scan an invitation QR code or read one from Photos, then review the invitation and request to join. Both people need an app version that supports this flow. Offline or closed apps check again when brought to the foreground.",
+            "New invitation QR cards use Pibbu’s app URL scheme. Scanners that support it can open Pibbu directly without a webpage. Previously saved web QR cards do not change automatically; share a new QR card from the app. The invitation and membership stay the same."
           ]
         },
         {
           "title": "A widget is empty or out of date",
           "paragraphs": [
-            "Open Lover and confirm that the intended space has synced. Edit the widget to select its space, member, and content type. iOS controls background execution and widget refresh budgets, so updates may be delayed. Check connectivity, iCloud availability, permissions, and Low Power Mode. Force-quitting the app can affect background updates."
+            "Open Pibbu and confirm that the intended space has synced. Edit the widget to select its space, member, and content type. iOS controls background execution and widget refresh budgets, so updates may be delayed. Check connectivity, iCloud availability, permissions, and Low Power Mode. Force-quitting the app can affect background updates."
           ]
         },
         {
@@ -183,7 +183,7 @@
         {
           "title": "Change permissions",
           "paragraphs": [
-            "Open Privacy & Support → Data & Permissions in Lover, or find Lover in iOS Settings. You can change camera, microphone, location, calendar, speech, photo-saving, and notification permissions. Declining one permission does not require granting unrelated permissions."
+            "Open Privacy & Support → Data & Permissions in Pibbu, or find Pibbu in iOS Settings. You can change camera, microphone, location, calendar, speech, photo-saving, and notification permissions. Declining one permission does not require granting unrelated permissions."
           ]
         },
         {

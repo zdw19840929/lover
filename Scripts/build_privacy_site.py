@@ -53,16 +53,16 @@ def render(content, document, base):
     return f'''<!doctype html>
 <html lang="{language}">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light dark"><title>{html.escape(title)} · Lover</title>
+<meta name="color-scheme" content="light dark"><title>{html.escape(title)} · Pibbu</title>
 <meta name="description" content="{html.escape(summary, quote=True)}">
 <link rel="stylesheet" href="{base}/styles.css"><link rel="icon" type="image/svg+xml" href="{base}/brand.svg"></head>
 <body><a class="skip" href="#main">{html.escape(site['navigation'])}</a>
-<div class="shell"><header><a class="brand" href="{base}/{language}/" aria-label="Lover · {html.escape(site['home'])}"><img src="{base}/brand.svg" width="46" height="46" alt=""><span>Lover</span></a>
+<div class="shell"><header><a class="brand" href="{base}/{language}/" aria-label="Pibbu · {html.escape(site['home'])}"><img src="{base}/brand.svg" width="46" height="46" alt=""><span>Pibbu</span></a>
 <nav class="languages" aria-label="{site['language']}">{language_links}</nav></header>
-<nav class="documents" aria-label="Lover">{navigation}</nav>
-<main id="main"><div class="hero"><p class="eyebrow">DAWEI · LOVER</p><h1>{html.escape(title)}</h1><p class="summary">{html.escape(summary)}</p><p class="date">{site['updatedLabel']} <time datetime="{content['updated']}">{content['updated']}</time></p></div>{main}
+<nav class="documents" aria-label="Pibbu">{navigation}</nav>
+<main id="main"><div class="hero"><p class="eyebrow">DAWEI · PIBBU</p><h1>{html.escape(title)}</h1><p class="summary">{html.escape(summary)}</p><p class="date">{site['updatedLabel']} <time datetime="{content['updated']}">{content['updated']}</time></p></div>{main}
 <section class="contact"><div><h2>{html.escape(site['contactTitle'])}</h2><p>{html.escape(site['contactBody'])}</p></div><a class="contact-button" href="mailto:{content['email']}">{html.escape(site['contactAction'])}</a></section></main>
-<footer><span>© {content['updated'][:4]} DAWEI · Lover</span><a href="mailto:{content['email']}">{content['email']}</a></footer></div></body></html>
+<footer><span>© {content['updated'][:4]} DAWEI · Pibbu</span><a href="mailto:{content['email']}">{content['email']}</a></footer></div></body></html>
 '''
 
 
