@@ -1,6 +1,6 @@
 {
   "language": "en",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "operator": "DAWEI",
   "email": "dw19840929@foxmail.com",
   "site": {
@@ -41,6 +41,15 @@
             "To coordinate requests, the CloudKit public database stores invitation identifiers, public keys, status, an encrypted space title, encrypted requests and encrypted decisions. Applicant nicknames and small avatars use Curve25519 key agreement and AES-GCM encryption for the relevant creator; each decision is encrypted for its applicant. Private keys and invitation secrets stay in the relevant account’s unshared CloudKit private zone. Chat, photos, voice messages, locations and checklist content are not stored in these public request records. A public database is not private: server-assigned account identifiers, record relationships and timestamps remain readable by app users and manageable by the developer in CloudKit Console.",
             "Existing open-link spaces are not converted automatically. If the creator confirms conversion to private invitations, space content and its storage zone are preserved. Existing public-link members lose access and need new invitations. Removing a member revokes future cloud access; it cannot recall copies already saved on their devices.",
             "Widgets display your selected content outside the app. Consider who can see your screen when choosing content and placing widgets."
+          ]
+        },
+        {
+          "title": "Safety, reports and blocked members",
+          "paragraphs": [
+            "Content protection runs on the device before sharing. It checks text and recognized text in images for a limited set of severe threats, abuse and sexual exploitation, and uses a bundled model to flag suspected nudity in images, avatars and drawing previews. Detection can miss content or make mistakes. It does not analyze the meaning of voice messages. These checks do not upload media to an AI provider or require an AI configuration.",
+            "Long-press a received message to report it. After your confirmation, DAWEI receives the reported nickname, message type and time, reason, explanation, hashed account/message references, report ID and CloudKit creator/timestamp metadata. Message text, photos, a drawing preview, voice audio or location details are attached only when you explicitly enable evidence. Reports are stored in the CloudKit public database with access limited to the reporter and administrators; other members cannot read them. Submitting a report does not grant administrators access to your private space.",
+            "Blocking hides that member’s messages in your chats, photo views, notifications and message widgets across spaces. The block list takes effect locally, is stored in the App Group, and syncs through your private CloudKit database. Other devices need to sync before a change applies. Blocking does not delete shared data, remove a member’s sharing permission or remotely erase saved copies. Unblocking restores the original messages except content separately restricted by moderation.",
+            "Administrators review reports and may publish a hashed message/account restriction in CloudKit for updated clients to apply. These records contain the hashed target and block/allow action, not report evidence. A restriction in the app does not itself revoke CloudKit sharing permissions; space creators can remove individual members. Reports and voluntarily submitted evidence are retained as needed to investigate, respond to appeals and meet applicable obligations. To request access, correction or deletion, or appeal an action, email support with the report ID. No automatic deletion deadline is promised."
           ]
         },
         {
@@ -172,6 +181,14 @@
           "title": "A widget is empty or out of date",
           "paragraphs": [
             "Open Pibbu and confirm that the intended space has synced. Edit the widget to select its space, member, and content type. iOS controls background execution and widget refresh budgets, so updates may be delayed. Check connectivity, iCloud availability, permissions, and Low Power Mode. Force-quitting the app can affect background updates."
+          ]
+        },
+        {
+          "title": "Report content or block a member",
+          "paragraphs": [
+            "Long-press a received message and choose Report message. Choose a reason, describe the issue, review whether to attach evidence, confirm consent, then submit. A successful upload shows a report ID. If it fails, the report has not been confirmed; retry or email support. Do not send passwords, invitation links or unnecessary private content.",
+            "Choose Block member from a received message or the member’s menu in Invite members. To unblock, open Me → Privacy & support → Safety & blocking. Blocking applies across spaces on your account and preserves shared messages. Offline changes apply on this device first, then sync. The space creator’s Remove member action separately revokes access to the space.",
+            "For urgent concerns or an appeal, email [dw19840929@foxmail.com](mailto:dw19840929@foxmail.com) with your report ID and relevant details. Reports are reviewed by an administrator, not automatically resolved. Local text/image checks are limited and can be wrong; voice messages still rely on reporting and blocking."
           ]
         },
         {
